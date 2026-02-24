@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "xsWB56sWuawfa6UQ09NDoU2bZjfLwL/lw17Zo2EgEig=",
+  "Source": "ApiCrudApp",
+  "BasePath": "_content/ApiCrudApp",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
